@@ -1,0 +1,26 @@
+# ===== Build (Maven) =====
+target/
+
+# ===== Java =====
+*.class
+hs_err_pid*
+replay_pid*
+
+# ===== IDEs =====
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Segredos e variáveis de ambiente =====
+.env
+.env.*
+!.env.example
