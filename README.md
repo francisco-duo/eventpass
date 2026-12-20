@@ -10,7 +10,33 @@ Java 25 · Spring Boot 4 · PostgreSQL · RabbitMQ · Docker
 
 ## Como executar
 
-_Instruções serão adicionadas na Aula 0.4._
+### Pré-requisitos
+
+- JDK 25
+- Docker Desktop (ou Docker Engine com Compose)
+
+### Infraestrutura local
+
+1. Copie o arquivo de variáveis e defina uma senha:
+   ```bash
+   cp .env.example .env
+   ```
+2. Suba os serviços:
+   ```bash
+   docker compose up -d
+   ```
+3. Confira se o PostgreSQL está `healthy`:
+   ```bash
+   docker compose ps
+   ```
+
+### Aplicação
+
+```bash
+./mvnw spring-boot:run
+```
+
+No Windows, use `.\mvnw.cmd spring-boot:run`.
 
 ## Documentação
 
