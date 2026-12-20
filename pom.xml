@@ -11,8 +11,8 @@
     <groupId>io.github.franciscoduo</groupId>
     <artifactId>eventpass</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name/>
-    <description/>
+    <name>EventPass</name>
+    <description>Plataforma de venda de ingressos e check-in de eventos</description>
     <url/>
     <licenses>
         <license/>
