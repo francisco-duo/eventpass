@@ -7,11 +7,11 @@
 
 Precisamos que nossa aplicação possa ser executada sem alterar o código ao mudar de ambiente.
 Dessa forma, a aplicação deve ser executada com sucesso mesmo em ambientes de desenvolvimento, teste ou produção.
-E sem guardar guardar as credenciais no repositório.
+E sem guardar as credenciais no repositório.
 
 ## Decisão
 
-Adotamos três conjuntos de configuração.
+Adotamos os seguintes conjuntos de configuração.
 
 - `application-dev.yaml` conjunto de configuração para o ambiente de desenvolvimento: lê as variáveis de ambiente do `.env` para ser executada junto com um banco de desenvolvimento;
 - `application-prod.yaml` conjunto de configuração para o ambiente de produção: esconde os detalhes do health check;
@@ -25,8 +25,8 @@ Adotamos três conjuntos de configuração.
 
 ## Consequências
 
-(+) o mesmo JAR roda em qualquer ambiente;
-(+) o .env é a fonte única de configuração local, para o Compose e para a aplicação;
-(+) em produção, uma variável esquecida derruba a aplicação na inicialização, e não horas depois;
-(−) antes do primeiro uso, o desenvolvedor precisa criar o .env;
-(−) o teste de contexto, por enquanto, não valida a conexão com o banco.
+- (+) o mesmo JAR roda em qualquer ambiente;
+- (+) o .env é a fonte única de configuração local, para o Compose e para a aplicação;
+- (+) em produção, uma variável esquecida derruba a aplicação na inicialização, e não horas depois;
+- (−) antes do primeiro uso, o desenvolvedor precisa criar o .env;
+- (−) o teste de contexto, por enquanto, não valida a conexão com o banco.
