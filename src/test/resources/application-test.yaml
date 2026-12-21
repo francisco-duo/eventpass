@@ -1,0 +1,7 @@
+# Configuração provisória: o teste de contexto não abre conexões com o banco.
+# No Módulo 1, o Testcontainers vai fornecer um PostgreSQL real para os testes.
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/eventpass_test
+    username: test
+    password: test
