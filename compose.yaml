@@ -8,9 +8,8 @@ services:
       POSTGRES_DB: ${POSTGRES_DB:?defina POSTGRES_DB no arquivo .env}
       POSTGRES_USER: ${POSTGRES_USER:?defina POSTGRES_USER no arquivo .env}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD no arquivo .env}
-      POSTGRES_PORT: ${POSTGRES_PORT:?defina POSTGRES_PORT no arquivo .env}
     ports:
-      - "127.0.0.1:{POSTGRES_PORT:-5432}:5432"
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
     volumes:
       - postgres-data:/var/lib/postgresql
     healthcheck:
