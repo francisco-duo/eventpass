@@ -3,7 +3,7 @@
 - **Status:** Aceito
 - **Data:** 2026-12-21
 
-## Contexto:
+## Contexto
 
 Precisamos que nossa aplicação possa ser executada sem alterar o código ao mudar de ambiente.
 Dessa forma, a aplicação deve ser executada com sucesso mesmo em ambientes de desenvolvimento, teste ou produção.
