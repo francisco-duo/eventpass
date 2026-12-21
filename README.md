@@ -1,4 +1,5 @@
 # EventPass
+[![CI](https://github.com/francisco-duo/eventpass/actions/workflows/ci.yml/badge.svg)](https://github.com/francisco-duo/eventpass/actions/workflows/ci.yml)
 
 Plataforma backend para venda de ingressos e check-in de eventos.
 
