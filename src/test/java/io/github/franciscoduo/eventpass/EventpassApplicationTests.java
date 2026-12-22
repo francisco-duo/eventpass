@@ -12,4 +12,8 @@ class EventpassApplicationTests {
     void contextLoads() {
     }
 
+    @Test
+    void ciMustFail() {
+        throw new AssertionError("Falha proposital para testar a CI");
+    }
 }
